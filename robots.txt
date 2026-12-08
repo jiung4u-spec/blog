@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blog.letstore.co.kr/sitemap.xml
